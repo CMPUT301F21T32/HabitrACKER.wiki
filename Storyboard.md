@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/wiki_images/figma.png)
+[https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/Storyboard-%20Closer%20Look%20(1).pdf](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/Storyboard-%20Closer%20Look%20(1).pdf)
