@@ -1,1 +1,7 @@
 [link to CRC cards](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/CRC%20Cards.pdf)
+![](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/CRC%20cards/Comment.PNG)
+![](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/CRC%20cards/CompleteEvent.PNG)
+![](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/CRC%20cards/Event.PNG)
+![](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/CRC%20cards/Habit.PNG)
+![](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/CRC%20cards/MissedEvent.PNG)
+![](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/CRC%20cards/Profile.PNG)
