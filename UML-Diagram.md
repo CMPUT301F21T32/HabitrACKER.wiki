@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/UML/UML.drawio.png)
+![](https://github.com/CMPUT301F21T32/HabitrACKER/blob/main/docs/UML/UML.png)
